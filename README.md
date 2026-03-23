@@ -1,6 +1,6 @@
 ## Hello there!
 
-My name is Ygor Prado, I am an 19 years old system analysis and development student at IFSP
+My name is Ygor Prado, and I am a 19-year-old Systems Analysis and Development student at IFSP.
 
 
 [![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](https://www.javascript.com/)
